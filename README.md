@@ -124,7 +124,7 @@ Lancement d'instance, configuration Nginx et mise en production.
 <tr>
 <td width="50%">
 
-**🌐 Simulation réseau d'entreprise (Cisco Packet Tracer)**
+**🌐 [Simulation réseau d'entreprise (Cisco Packet Tracer)](https://github.com/kossibihaho/Projet_CISCO)** 
 
 Architecture multi-départements : VLANs, routage inter-VLAN, OSPF, DHCP, PAT, ACL.
 
