@@ -1,7 +1,7 @@
 <h1 align="center">Salut, je suis Kossi BIHAHO 👋</h1>
 
 <p align="center">
-  Élève ingénieur en Réseaux, Systèmes et Services Programmables à l'École Nationale des Sciences Appliquées de Marrakech, je suis passionné par le DevOps et le Cloud Computing. Mon projet phare : un réseau 5G privé virtualisé pour superviser un terminal portuaire frigorifique, réalisé en équipe. Motivé, orienté processus et résultats, je suis prêt à appliquer et développer mes compétences dans une équipe innovante.
+  Élève ingénieur en Réseaux, Systèmes et Services Programmables à l'École Nationale des Sciences Appliquées de Marrakech, je suis passionné par le DevOps et le Cloud Computing. Motivé, orienté processus et résultats, je suis prêt à appliquer et développer mes compétences dans une équipe innovante.
 </p>
 
 <p align="center">
@@ -216,7 +216,7 @@ Projet de groupe : prétraitement de données, comparaison de modèles de prédi
 ---
 
 <p align="center">
-  <b>📫 N'hésitez pas à me contacter pour toute opportunité en DevOps, Cloud, Systèmes, Réseaux ou 5G !</b>
+  <b>📫 N'hésitez pas à me contacter pour toute opportunité en DevOps, Cloud, Systèmes, Réseaux ou Infrastructures !</b>
 </p>
 
 <p align="center">
